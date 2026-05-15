@@ -1,0 +1,7 @@
+C:\Users\daniel.feria\Documents\senteinoaro\SenteiNoAro\SenteiNoAro\bin\Debug\SenteiNoAro.exe.config
+C:\Users\daniel.feria\Documents\senteinoaro\SenteiNoAro\SenteiNoAro\bin\Debug\SenteiNoAro.exe
+C:\Users\daniel.feria\Documents\senteinoaro\SenteiNoAro\SenteiNoAro\bin\Debug\SenteiNoAro.pdb
+C:\Users\daniel.feria\Documents\senteinoaro\SenteiNoAro\SenteiNoAro\obj\Debug\SenteiNoAro.csproj.AssemblyReference.cache
+C:\Users\daniel.feria\Documents\senteinoaro\SenteiNoAro\SenteiNoAro\obj\Debug\SenteiNoAro.csproj.CoreCompileInputs.cache
+C:\Users\daniel.feria\Documents\senteinoaro\SenteiNoAro\SenteiNoAro\obj\Debug\SenteiNoAro.exe
+C:\Users\daniel.feria\Documents\senteinoaro\SenteiNoAro\SenteiNoAro\obj\Debug\SenteiNoAro.pdb
